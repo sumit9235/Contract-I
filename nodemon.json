@@ -1,0 +1,5 @@
+{
+  "watch": ["utils", "controllers", "routes", "services"],
+  "ext": "js,json",
+  "exec": "node utils/server.js"
+}
